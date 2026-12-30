@@ -33,17 +33,9 @@ Integrations: 4  Findings: 9
 
 ![Map from the systems that connect, through gateways and checks, to the data and systems they protect](docs/architecture.svg)
 
-```mermaid
-flowchart LR
-    N[New integration] --> I[Add it to the inventory]
-    I --> C[Check in the pull request]
-    C -- High finding --> F[Fix the design]
-    F --> I
-    C -- Clean --> A[Owner approves]
-    A --> B[Build it]
-    B --> R[Review twice a year]
-    R --> C
-```
+Open and edit in draw.io: [architecture](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fcloud-integration-guardrails%2Fmain%2Fdocs%2Farchitecture.drawio) · [workflow](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fcloud-integration-guardrails%2Fmain%2Fdocs%2Fworkflow.drawio)
+
+![Approving a new integration, as a flowchart](docs/workflow.svg)
 
 ## What it checks
 
@@ -142,7 +134,7 @@ cloud-integration-guardrails/
 │   └── __main__.py     the command line
 ├── examples/inventory.json   fictional systems and integrations
 ├── tests/test_integrations.py
-├── docs/architecture.svg
+├── docs/               diagrams, as images and editable draw.io files
 └── LICENSE
 ```
 
@@ -160,4 +152,4 @@ Issues and pull requests are welcome. Please leave out real system names, creden
 
 ## License and trademarks
 
-[MIT](LICENSE). This is an independent project, not affiliated with or endorsed by any vendor named here. Product names are trademarks of their owners.
+[MIT](LICENSE). This is an independent project, not affiliated with or endorsed by any vendor named here. Diagrams were made with draw.io. Product names and icons belong to their owners.
